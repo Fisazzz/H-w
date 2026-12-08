@@ -1,0 +1,25 @@
+@keyframes flower-x {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 114.286%;
+  }
+}
+@keyframes flower-y {
+  0% {
+    background-position-y: 0;
+  }
+  100% {
+    background-position-y: 133.333%;
+  }
+}
+.flower {
+  animation:
+    flower-x 0.5s infinite steps(8),
+    flower-y 2s infinite steps(4);
+  animation-play-state: paused;
+}
+.flower:hover {
+  animation-play-state: running;
+}

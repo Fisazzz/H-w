@@ -1,0 +1,12 @@
+@media screen and (max-width: 600px) {
+  .sprite {
+    max-width: 100%;
+  }
+  .flower {
+    width: 8rem;
+    height: 8rem;
+  }
+  .section_lead {
+    max-width: 100%;
+  }
+}

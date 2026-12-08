@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Manrope", Arial, Helvetica, sans-serif;
+  color: #161616;
+  background-color: #f4f4f1;
+  line-height: 1.5;
+  font-size: 1rem;
+  overflow-x: hidden;
+}
+section {
+  position: relative;
+  margin: 4rem auto;
+  width: 90%;
+}
+main {
+  width: 100%;
+  margin: 0 auto;
+}
+.section_lead {
+  max-width: 80%;
+  font-size: clamp(20px, 3vw, 34px);
+}
+.section_title {
+  font-size: clamp(26px, 4vw, 42px);
+  font-weight: 600;
+}
+
+/* спрайты */
+.sprites {
+  margin-top: 4rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.sprite {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  flex: 1 1 15rem;
+  max-width: 24rem;
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+.sprite_title {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+.sprite_media {
+  background-color: #000000;
+  border-radius: 1rem;
+  display: flex;
+  justify-content: center;
+  min-height: 10rem;
+  align-items: center;
+}
+.flower {
+  width: 10rem;
+  height: 10rem;
+  background-image: url("../images/flower.png");
+  background-size: 800% 400%;
+}
