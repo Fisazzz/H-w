@@ -61,7 +61,7 @@ main {
 }
 .flower {
   width: 10rem;
-  height: 10rem;
+  aspect-ratio: 1 / 1;
   background-image: url("../images/flower.png");
   background-size: 800% 400%;
 }
